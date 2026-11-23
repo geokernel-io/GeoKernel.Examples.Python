@@ -6,6 +6,7 @@ Install once in your virtual environment with `python -m pip install -r requirem
 ## Agent workflows (needs geokernel newer than 1.5.40)
 
 - [Agent Map Assistant](agent_map_assistant-README.md): `agent_map_assistant.py`, ask for map operations in plain language; an LLM (or the offline demo's prepared plans) proposes a workflow DSL v2 plan that GeoKernel validates, previews, runs after confirmation when it changes data, undoes and records with hash-chained provenance. Python port of the Qt example; uses `geokernel.agent`.
+- [Text-prompt change detection](text_prompt_change_detection-README.md): `text_prompt_change_detection.py`, type what to look for ("building", "greenhouse") and see where it appeared and disappeared between two dates or over a 9-date series, with a timeline, a QA review queue and GeoPackage export (SAM 3, objects tracked from date to date). Python port of the Qt example; uses `geokernel.change`.
 
 ## DSM to DTM examples (published SDK 1.5.40)
 
