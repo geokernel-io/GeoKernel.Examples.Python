@@ -12,6 +12,10 @@ Install once in your virtual environment with `python -m pip install -r requirem
 - [Spatial embedding search](spatial_embedding_search-README.md): `spatial_embedding_search.py`, search AlphaEarth embeddings of the Netherlands (3 years, 2 UTM zones) for places like a seed place, limited to one CRS, extent and time span, with the records each filter rejected. Python port of the Qt example; uses `geokernel.semantic`.
 - [What is in this area?](vlm_image_qa-README.md): `vlm_image_qa.py`, pick an area of an aerial photo; Florence-2 describes it and marks objects named in plain language on this computer, and a remote vision model (optional) answers questions about it. Python port of the Qt example; uses `geokernel.vlm`.
 
+## Point cloud AI (needs geokernel newer than 1.5.40)
+
+- [Point cloud classification](point_cloud_classification-README.md): `point_cloud_classification.py`, classify every point of an aerial LiDAR crop (Zurich, swissSURFACE3D) with a GeoKernel AI model on CPU or CUDA; AI and source classes in the native 3D viewer, per-class points and IoU against the provider's classes. Python port of the Qt example; uses `geokernel.ai`.
+
 ## DSM to DTM examples (published SDK 1.5.40)
 
 - [DSM to DTM](dsm_to_dtm-README.md): `dsm_to_dtm.py`, ground beneath buildings; two linked native 3D views of an original DSM and prepared classical/AI terrain, numeric height transition, fixed transect profile and reference metrics. Install `requirements-dsm-to-dtm.txt`.
