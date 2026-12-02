@@ -8,9 +8,10 @@ plan is shown before anything runs, steps that change data need your confirmatio
 that exact plan, and every executed workflow can be undone and is recorded with
 hash-chained provenance.
 
-The window is PySide6 with the native GeoKernel 2D viewer embedded; the chat panel is
-plain PySide6 on top of `geokernel.agent.GisAgent` (evaluate, run, undo, provenance)
-and `geokernel.agent.propose` (LLM call on a worker thread).
+The window is PySide6 with the native GeoKernel 2D viewer embedded and the SDK chat panel
+`geokernel.agent_panel.GisAgentPanel` next to it (roadmap AGT-05): the example only loads the
+layers and calls `panel.attach(viewer, grounding_notes=..., prepared_plans=...)`. The panel
+plans on a worker thread, previews, runs, undoes and shows provenance.
 
 ## Requirements and run
 
@@ -24,8 +25,12 @@ $env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
 python agent_map_assistant.py
 ```
 
-With geokernel 1.5.40 or earlier the example exits with a message that the agent API
+With geokernel 1.5.40 or earlier the example exits with a message that the agent panel
 is missing.
+
+`python agent_map_assistant.py --smoke` runs the six prepared requests through the panel
+(confirming the two that change data), undoes the last one, prints one line per request and
+exits with 0 when everything ran.
 
 ### Planner: offline demo or an LLM
 
