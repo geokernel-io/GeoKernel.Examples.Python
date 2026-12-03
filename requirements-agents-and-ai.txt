@@ -1,0 +1,4 @@
+# Published SDK for the agent, embedding, VLM, change detection and point cloud examples.
+# The formats extra adds the DuckDB runtime that GeoKernel.Analysis (change detection) loads.
+geokernel[formats]==1.5.41
+PySide6==6.11.0

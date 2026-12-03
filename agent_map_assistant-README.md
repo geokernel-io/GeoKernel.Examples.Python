@@ -15,18 +15,13 @@ plans on a worker thread, previews, runs, undoes and shows provenance.
 
 ## Requirements and run
 
-Needs a **geokernel package with the agent API (newer than 1.5.40)**, PySide6 6.11,
-Windows x64 and a valid GeoKernel license. Until that release is on PyPI, use the
-`GeoKernel.Python` sources and a GeoKernel runtime built from source:
+Requires Windows x64, a valid GeoKernel license and the published geokernel **1.5.41**
+package with PySide6 6.11 ([requirements-agents-and-ai.txt](requirements-agents-and-ai.txt)):
 
 ```powershell
-$env:PYTHONPATH = "D:\projects\GeoKernel.Python\src"
-$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
+python -m pip install -r requirements-agents-and-ai.txt
 python agent_map_assistant.py
 ```
-
-With geokernel 1.5.40 or earlier the example exits with a message that the agent panel
-is missing.
 
 `python agent_map_assistant.py --smoke` runs the six prepared requests through the panel
 (confirming the two that change data), undoes the last one, prints one line per request and

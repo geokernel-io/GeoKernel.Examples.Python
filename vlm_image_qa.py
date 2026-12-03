@@ -4,7 +4,7 @@ Python port of the Qt VlmImageQA example. Florence-2 runs on this computer and d
 picked area or marks objects named in plain language (e.g. car); a remote vision model answers
 questions about the area when GEOKERNEL_LLM_PROVIDER / GEOKERNEL_LLM_MODEL and the provider's key
 are set (the area's pixels are then sent to that provider). geokernel.vlm, C ABI
-GeoKernelVlmAssistant_*. Needs a geokernel package with the VLM assistant API (newer than 1.5.40).
+GeoKernelVlmAssistant_*. Needs a geokernel package with the VLM assistant API (1.5.41 or newer).
 
     python vlm_image_qa.py [--smoke]
 
@@ -247,7 +247,7 @@ class Window(QMainWindow):
 def main() -> int:
     app = QApplication(sys.argv)
     if VlmAssistant is None:
-        print("This example needs a geokernel package with the VLM assistant API (newer than 1.5.40).")
+        print("This example needs a geokernel package with the VLM assistant API (1.5.41 or newer).")
         return 1
     window = Window(smoke="--smoke" in sys.argv[1:])
     window.show()

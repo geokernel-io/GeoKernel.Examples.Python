@@ -4,7 +4,7 @@ Python port of the Qt SimilaritySearch example. Every 80 m cell of the AlphaEart
 embedding grid (64 values per cell, GeoKernel.SampleData) is ranked by cosine similarity to
 the query (one cell, or the mean of a box); the viewer shows a heat map of the most similar
 cells and outlines the best separated matches (geokernel.similarity, C ABI GeoKernelSimilarity_*).
-Needs a geokernel package with the find-similar API (newer than 1.5.40).
+Needs a geokernel package with the find-similar API (1.5.41 or newer).
 
     python similarity_search.py [--smoke]
 """
@@ -213,7 +213,7 @@ class Window(QMainWindow):
 def main() -> int:
     app = QApplication(sys.argv)
     if SimilaritySearch is None:
-        print("This example needs a geokernel package with the find-similar API (newer than 1.5.40).")
+        print("This example needs a geokernel package with the find-similar API (1.5.41 or newer).")
         return 1
     window = Window(smoke="--smoke" in sys.argv[1:])
     window.show()

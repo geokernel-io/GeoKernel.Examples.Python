@@ -9,7 +9,7 @@ Five lessons show what each stage guarantees: a plan that runs, the same plan gi
 same result, proposals that never run, confirmation bound to one exact plan, and a
 provenance record that shows any change made to it. The lessons run offline with
 prepared proposals; your own requests need an LLM (GEOKERNEL_LLM_PROVIDER).
-Needs a geokernel package with the agent API (newer than 1.5.40).
+Needs a geokernel package with the agent API (1.5.41 or newer).
 
     python agent_planner_basics.py [--smoke]
 """
@@ -512,7 +512,7 @@ def main() -> int:
     app = QApplication(sys.argv)
     if GisAgent is None:
         QMessageBox.critical(None, TITLE, "This geokernel package has no agent API. AgentPlannerBasics needs a "
-                             "geokernel release newer than 1.5.40.")
+                             "geokernel release 1.5.41 or newer.")
         return 1
     window = AgentPlannerBasics(smoke="--smoke" in sys.argv[1:])
     window.show()

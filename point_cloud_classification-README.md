@@ -8,12 +8,11 @@ the Viewer3D point preview (`GeoKernel3D_LoadPointCloud`, `GeoKernel3D_SetPointC
 
 ## Run
 
-The point cloud classifier ships after geokernel **1.5.40**. Until the next release, run against the
-GeoKernel.Python sources and a native runtime that contains it:
+Requires Windows x64, a valid GeoKernel license and the published geokernel **1.5.41**
+package with PySide6 6.11 ([requirements-agents-and-ai.txt](requirements-agents-and-ai.txt)):
 
 ```powershell
-$env:PYTHONPATH = "<GeoKernel.Python>\src"
-$env:GEOKERNEL_BIN = "<GeoKernel runtime folder>"
+python -m pip install -r requirements-agents-and-ai.txt
 python point_cloud_classification.py
 ```
 

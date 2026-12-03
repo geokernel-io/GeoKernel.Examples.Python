@@ -5,8 +5,8 @@ Oosterwold series is segmented once with the SAM 3 text package and the objects 
 tracked from date to date (geokernel.change, C ABI GeoKernelChange_*). The timeline
 shows the objects present on each date, the new ones and the ones gone since the
 previous date; the changes of each interval go through a QA review queue and the
-accepted ones can be saved. Needs a geokernel package with the change task API (newer
-than 1.5.40).
+accepted ones can be saved. Needs a geokernel package with the change task API (1.5.41
+or newer).
 
     python text_prompt_change_detection.py [--smoke]
 """
@@ -467,7 +467,7 @@ class Window(QMainWindow):
 def main() -> int:
     app = QApplication(sys.argv)
     if ChangeTasks is None:
-        print("This example needs a geokernel package with the change task API (newer than 1.5.40).")
+        print("This example needs a geokernel package with the change task API (1.5.41 or newer).")
         return 1
     window = Window(smoke="--smoke" in sys.argv[1:])
     window.show()

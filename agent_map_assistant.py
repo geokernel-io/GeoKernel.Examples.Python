@@ -5,7 +5,7 @@ Python port of the Qt AgentMapAssistant example, built on the SDK chat panel
 demo with prepared plans) proposes a workflow DSL v2 plan; GeoKernel validates it, the plan
 is shown before anything runs, steps that change data need the user's confirmation of that
 exact plan, and every executed workflow is undoable and recorded with hash-chained
-provenance. Needs a geokernel package with the agent panel (newer than 1.5.40).
+provenance. Needs a geokernel package with the agent panel (1.5.41 or newer).
 
     python agent_map_assistant.py [--smoke]
 
@@ -154,7 +154,7 @@ def main() -> int:
     app = QApplication(sys.argv)
     smoke = "--smoke" in sys.argv[1:]
     if GisAgentPanel is None:
-        message = "This geokernel package has no agent panel. AgentMapAssistant needs a geokernel release newer than 1.5.40."
+        message = "This geokernel package has no agent panel. AgentMapAssistant needs a geokernel release 1.5.41 or newer."
         if smoke:
             print(f"smoke: failed: {message}", file=sys.stderr)
         else:

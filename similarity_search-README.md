@@ -8,12 +8,11 @@ example on top of `geokernel.similarity` (`SimilaritySearch`, C ABI `GeoKernelSi
 
 ## Run
 
-The find-similar API ships after geokernel **1.5.40**. Until the next release, run against the
-GeoKernel.Python sources and a native runtime with the API:
+Requires Windows x64, a valid GeoKernel license and the published geokernel **1.5.41**
+package with PySide6 6.11 ([requirements-agents-and-ai.txt](requirements-agents-and-ai.txt)):
 
 ```powershell
-$env:PYTHONPATH = "D:\projects\GeoKernel.Python\src"
-$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
+python -m pip install -r requirements-agents-and-ai.txt
 python similarity_search.py
 ```
 

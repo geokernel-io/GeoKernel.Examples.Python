@@ -4,7 +4,7 @@ Python port of the Qt SpatialEmbeddingSearch example, built on geokernel.semanti
 The AlphaEarth embeddings of the Netherlands (2018 / 2021 / 2024, 1 km cells in UTM zones 31N and 32N,
 GeoKernel.SampleData) become 227 424 index records, each with its extent, CRS and year. A query takes a
 seed cell's embedding with a CRS, an extent and years; the index returns the most similar records that
-pass all three filters and counts what each filter rejected. Needs geokernel newer than 1.5.40.
+pass all three filters and counts what each filter rejected. Needs geokernel 1.5.41 or newer.
 
     python spatial_embedding_search.py [--smoke]
 """

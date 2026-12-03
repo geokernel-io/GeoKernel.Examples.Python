@@ -3,7 +3,9 @@
 The existing examples use the shared `requirements.txt`, pinned to GeoKernel 1.5.39.
 Install once in your virtual environment with `python -m pip install -r requirements.txt`.
 
-## Agent workflows (needs geokernel newer than 1.5.40)
+## Agent workflows (published SDK 1.5.41)
+
+Install `requirements-agents-and-ai.txt` for this section and the next one.
 
 - [Agent Map Assistant](agent_map_assistant-README.md): `agent_map_assistant.py`, ask for map operations in plain language; an LLM (or the offline demo's prepared plans) proposes a workflow DSL v2 plan that GeoKernel validates, previews, runs after confirmation when it changes data, undoes and records with hash-chained provenance. Python port of the Qt example; uses `geokernel.agent`.
 - [Agent Planner Basics](agent_planner_basics-README.md): `agent_planner_basics.py`, five lessons send map requests through the planner one stage at a time (proposal, validation, execution, provenance): the same plan gives the same result, bad proposals never run, confirmation is bound to one exact plan and the provenance record shows any change. Python port of the Qt example; uses `geokernel.agent`.
@@ -12,7 +14,7 @@ Install once in your virtual environment with `python -m pip install -r requirem
 - [Spatial embedding search](spatial_embedding_search-README.md): `spatial_embedding_search.py`, search AlphaEarth embeddings of the Netherlands (3 years, 2 UTM zones) for places like a seed place, limited to one CRS, extent and time span, with the records each filter rejected. Python port of the Qt example; uses `geokernel.semantic`.
 - [What is in this area?](vlm_image_qa-README.md): `vlm_image_qa.py`, pick an area of an aerial photo; Florence-2 describes it and marks objects named in plain language on this computer, and a remote vision model (optional) answers questions about it. Python port of the Qt example; uses `geokernel.vlm`.
 
-## Point cloud AI (needs geokernel newer than 1.5.40)
+## Point cloud AI (published SDK 1.5.41)
 
 - [Point cloud classification](point_cloud_classification-README.md): `point_cloud_classification.py`, classify every point of an aerial LiDAR crop (Zurich, swissSURFACE3D) with a GeoKernel AI model on CPU or CUDA; AI and source classes in the native 3D viewer, per-class points and IoU against the provider's classes. Python port of the Qt example; uses `geokernel.ai`.
 
